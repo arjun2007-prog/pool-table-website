@@ -1,4 +1,3 @@
-// lib/supabase/admin.ts
 // Uses service role key for admin write operations
 import { createClient } from "@supabase/supabase-js";
 

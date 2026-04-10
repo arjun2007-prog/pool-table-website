@@ -1,4 +1,3 @@
-// lib/algorithms/standings.ts
 
 import type { StandingsRow } from "@/types/database";
 

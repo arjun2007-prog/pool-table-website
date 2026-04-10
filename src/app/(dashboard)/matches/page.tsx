@@ -1,4 +1,3 @@
-// src/app/(dashboard)/matches/page.tsx
 "use client";
 
 import { ActivateMatchModal } from "@/components/matches/ActivateMatchModal";

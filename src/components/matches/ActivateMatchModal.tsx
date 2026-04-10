@@ -1,4 +1,3 @@
-// components/matches/ActivateMatchModal.tsx
 "use client";
 
 import { useState } from "react";
@@ -66,8 +65,8 @@ export function ActivateMatchModal({
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-      <div className="w-full max-w-md rounded-2xl bg-zinc-900 border border-zinc-800 shadow-2xl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4 animate-backdrop">
+      <div className="w-full max-w-md rounded-2xl bg-zinc-900 border border-zinc-800 shadow-2xl animate-modal">
         <div className="flex items-center justify-between p-6 border-b border-zinc-800">
           <div>
             <h2 className="text-base font-semibold text-zinc-50">Activate Match</h2>

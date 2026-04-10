@@ -1,6 +1,7 @@
-// src/app/(dashboard)/layout.tsx
+"use client";
 import Link from "next/link";
-import { Trophy, Users, Swords, BarChart3, GitBranch } from "lucide-react";
+import { usePathname } from "next/navigation";
+import { Trophy, Users, Swords, BarChart3, GitBranch, Settings } from "lucide-react";
 
 const navItems = [
   { href: "/", label: "Dashboard", icon: Trophy },
@@ -10,11 +11,9 @@ const navItems = [
   { href: "/bracket", label: "Bracket", icon: GitBranch },
 ];
 
-export default function DashboardLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function DashboardLayout({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+
   return (
     <div className="min-h-screen bg-zinc-950">
       <nav className="border-b border-zinc-800 bg-zinc-950/90 backdrop-blur-sm sticky top-0 z-40">
@@ -39,11 +38,20 @@ export default function DashboardLayout({
                   <span className="hidden sm:inline">{label}</span>
                 </Link>
               ))}
+              <Link
+                href="/admin"
+                className="flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium text-zinc-600 hover:text-zinc-50 hover:bg-zinc-800 transition-all duration-150"
+              >
+                <Settings className="h-4 w-4" />
+                <span className="hidden sm:inline">Admin</span>
+              </Link>
             </div>
           </div>
         </div>
       </nav>
-      <main className="max-w-7xl mx-auto px-4 py-8">{children}</main>
+      <main key={pathname} className="max-w-7xl mx-auto px-4 py-8 animate-page-in">
+        {children}
+      </main>
     </div>
   );
 }

@@ -1,4 +1,3 @@
-// components/standings/StandingsTable.tsx
 "use client";
 
 import type { StandingsRow, BadgeKey } from "@/types/database";

@@ -1,4 +1,3 @@
-// types/database.ts
 
 export type PlayerRow = {
   id: string;

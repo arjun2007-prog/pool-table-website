@@ -1,4 +1,3 @@
-// app/(dashboard)/standings/page.tsx
 import { StandingsTable } from "@/components/standings/StandingsTable";
 import { createClient } from "@/lib/supabase/server";
 import type { BadgeKey } from "@/types/database";

@@ -1,4 +1,3 @@
-// src/app/(dashboard)/tournaments/new/page.tsx
 "use client";
 
 import { useRouter } from "next/navigation";

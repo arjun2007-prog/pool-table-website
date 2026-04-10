@@ -1,4 +1,3 @@
-// app/api/tournaments/[id]/generate/route.ts
 import {
   generateRoundRobinPairings,
   shuffleArray,

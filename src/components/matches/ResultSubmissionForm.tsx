@@ -1,4 +1,3 @@
-// components/matches/ResultSubmissionForm.tsx
 "use client";
 
 import { calculateGameDominance } from "@/lib/algorithms/dominance";
@@ -103,8 +102,8 @@ export function ResultSubmissionForm({ match, onClose, onSuccess }: Props) {
   }
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-      <div className="w-full max-w-2xl rounded-2xl bg-zinc-900 border border-zinc-800 shadow-2xl max-h-[90vh] overflow-y-auto">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4 animate-backdrop">
+      <div className="w-full max-w-2xl rounded-2xl bg-zinc-900 border border-zinc-800 shadow-2xl max-h-[90vh] overflow-y-auto animate-modal">
         <div className="flex items-center justify-between p-6 border-b border-zinc-800 sticky top-0 bg-zinc-900 z-10">
           <div>
             <h2 className="text-base font-semibold text-zinc-50">Submit Result</h2>

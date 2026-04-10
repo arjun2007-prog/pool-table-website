@@ -1,4 +1,3 @@
-// app/api/matches/[id]/activate/route.ts
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NextRequest, NextResponse } from "next/server";
 

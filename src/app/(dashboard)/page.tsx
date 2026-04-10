@@ -1,4 +1,3 @@
-// src/app/(dashboard)/page.tsx
 import { createClient } from "@/lib/supabase/server";
 import { Activity, CheckCircle, Clock, Users, Plus } from "lucide-react";
 import Link from "next/link";

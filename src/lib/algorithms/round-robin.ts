@@ -1,4 +1,3 @@
-// lib/algorithms/round-robin.ts
 
 import type { RoundRobinPairing } from "@/types/app";
 

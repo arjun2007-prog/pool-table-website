@@ -1,4 +1,3 @@
-// lib/algorithms/dominance.ts
 
 import type { MatchGameInput } from "@/types/app";
 import type { WinType } from "@/types/database";

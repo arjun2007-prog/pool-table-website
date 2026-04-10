@@ -1,4 +1,3 @@
-// types/app.ts
 
 import type {
   MatchGameRow,

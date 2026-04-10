@@ -1,4 +1,3 @@
-// lib/algorithms/elo.ts
 
 const K = 32;
 

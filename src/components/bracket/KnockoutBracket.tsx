@@ -1,4 +1,3 @@
-// components/bracket/KnockoutBracket.tsx
 "use client";
 
 import type { BracketMatch } from "@/types/app";

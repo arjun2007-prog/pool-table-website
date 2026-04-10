@@ -1,4 +1,3 @@
-// lib/algorithms/badges.ts
 
 export type BadgeKey =
   | "on_fire"
@@ -74,7 +73,6 @@ export const BADGE_META: Record<
   },
 };
 
-// --- Types for badge computation ---
 
 export type MatchRecord = {
   id: string;
@@ -97,7 +95,6 @@ export type GameRecord = {
   dominance_points: number;
 };
 
-// --- Helpers ---
 
 /**
  * Returns the current consecutive win streak (from most recent match backwards).
@@ -181,7 +178,6 @@ function hasConsecutiveCleanGames(
   return false;
 }
 
-// --- Main badge computation ---
 
 /**
  * Computes all badges earned by a player within a tournament.

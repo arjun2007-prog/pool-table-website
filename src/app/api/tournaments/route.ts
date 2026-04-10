@@ -1,4 +1,3 @@
-// app/api/tournaments/route.ts
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { NextRequest, NextResponse } from "next/server";

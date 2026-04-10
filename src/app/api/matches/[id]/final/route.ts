@@ -1,5 +1,3 @@
-// app/api/matches/[id]/final/route.ts
-// Called after both semi-finals are completed to create the final
 import { createAdminClient } from "@/lib/supabase/admin";
 import { NextRequest, NextResponse } from "next/server";
 

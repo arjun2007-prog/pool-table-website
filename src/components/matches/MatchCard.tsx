@@ -1,4 +1,3 @@
-// components/matches/MatchCard.tsx
 "use client";
 
 import { Badge } from "@/components/ui/badge";

@@ -1,16 +1,15 @@
-// app/api/players/route.ts
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
 import { NextRequest, NextResponse } from "next/server";
 
-export async function GET() {
+export async function GET(request: NextRequest) {
+  const all = request.nextUrl.searchParams.get("all");
   const supabase = await createClient();
 
-  const { data, error } = await supabase
-    .from("players")
-    .select("*")
-    .eq("active", true)
-    .order("name");
+  let query = supabase.from("players").select("*").order("name");
+  if (!all) query = query.eq("active", true);
+
+  const { data, error } = await query;
 
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });

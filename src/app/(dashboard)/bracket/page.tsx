@@ -1,4 +1,3 @@
-// app/(dashboard)/bracket/page.tsx
 import { KnockoutBracket } from "@/components/bracket/KnockoutBracket";
 import { createClient } from "@/lib/supabase/server";
 

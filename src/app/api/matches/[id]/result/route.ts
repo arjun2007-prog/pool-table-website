@@ -1,4 +1,3 @@
-// app/api/matches/[id]/result/route.ts
 import {
   calculateGameDominance,
   determineMatchWinner,
